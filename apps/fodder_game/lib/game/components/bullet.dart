@@ -80,7 +80,7 @@ class Bullet extends PositionComponent with CollisionCallbacks, HasAudioSystem {
 
   @override
   Future<void> onLoad() async {
-    add(CircleHitbox());
+    await add(CircleHitbox());
   }
 
   @override

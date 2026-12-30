@@ -182,7 +182,9 @@ abstract class Soldier extends SpriteAnimationGroupComponent<SoldierState>
     current = SoldierState.idle;
 
     // Add the collision hitbox, centred on the sprite.
-    add(RectangleHitbox(size: hitboxSize, position: (size - hitboxSize) / 2));
+    await add(
+      RectangleHitbox(size: hitboxSize, position: (size - hitboxSize) / 2),
+    );
   }
 
   @override
