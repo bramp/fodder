@@ -18,10 +18,11 @@ Future<FlameGame> _buildTree({
   final game = FlameGame();
   await game.onLoad();
   // Process the pending-add queue.
-  game
-    ..add(audio)
-    ..add(consumer)
-    ..update(0);
+  final audioAdded = game.add(audio);
+  final consumerAdded = game.add(consumer);
+  game.update(0);
+  await audioAdded;
+  await consumerAdded;
   return game;
 }
 

@@ -1,4 +1,3 @@
-import 'dart:async';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
@@ -43,7 +42,7 @@ class _CrtEffectWrapperState extends State<CrtEffectWrapper>
       vsync: this,
       duration: const Duration(seconds: 1),
     );
-    unawaited(_controller.repeat());
+    _controller.repeat();
 
     _stopwatch.start();
   }
